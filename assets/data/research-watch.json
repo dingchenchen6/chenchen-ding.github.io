@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:41:00.676198+00:00",
+  "generated_at": "2026-12-01T22:46:54.939229+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,27 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 51.899002,
+      "relevance_score": 55.838776,
       "keyword_score": 12.5,
-      "score": 6.682
+      "score": 6.7014
+    },
+    {
+      "id": "https://openalex.org/W7241635315",
+      "title": "Reef Fish Community Structure Is Shaped by Biogeography and Spatial Scale",
+      "publication_date": "2026-11-29",
+      "journal": "Global Ecology and Biogeography",
+      "authors_text": "Mariana G. Bender, Juan P. Quimbayo, Melina F. Maxwell, Sergio R. Floeter, Fabien Leprieur",
+      "abstract": "Aim Investigating biodiversity dimensions across space can reveal the roles of evolutionary, historical, and ecological processes in community assembly, yet how these drivers vary across spatial scales remains largely unresolved. We combined abundance, traits, and phylogenetic data for 1855 reef fish species to assess the functional and phylogenetic struc...",
+      "primary_url": "https://doi.org/10.1111/geb.70344",
+      "doi_url": "https://doi.org/10.1111/geb.70344",
+      "openalex_url": "https://openalex.org/W7241635315",
+      "type": "article",
+      "matched_topic_keys": [
+        "ecological_modelling_biogeography"
+      ],
+      "relevance_score": 26.841679,
+      "keyword_score": 9.7,
+      "score": 5.8139
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -34,27 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 54.176537,
+      "relevance_score": 58.954258,
       "keyword_score": 10.2,
-      "score": 5.592
-    },
-    {
-      "id": "https://openalex.org/W7123615012",
-      "title": "Protected areas, habitat integrity and terrestrial mammal biodiversity in Lebanon",
-      "publication_date": "2026-01-14",
-      "journal": "Environmental Conservation",
-      "authors_text": "Giacomo Cremonesi, Stefano Rota Martir, Alessandra Gagliardi, Shadi El Indary, Maher Mckenna et al.",
-      "abstract": "Summary Political instability, socio-economic challenges and ongoing conflict hinder effective conservation and monitoring efforts within Lebanon’s nature reserves (NRs) and thus threaten the country’s biodiversity. The first nationwide NR mammal survey in 2023–2024 employed camera traps and line transect sampling to assess species presence and evaluate t...",
-      "primary_url": "https://doi.org/10.1017/s0376892925100283",
-      "doi_url": "https://doi.org/10.1017/s0376892925100283",
-      "openalex_url": "https://openalex.org/W7123615012",
-      "type": "article",
-      "matched_topic_keys": [
-        "species_distribution_monitoring"
-      ],
-      "relevance_score": 30.072338,
-      "keyword_score": 9.4,
-      "score": 5.0247
+      "score": 5.6145
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 41.493557,
+      "relevance_score": 45.05048,
       "keyword_score": 8.6,
-      "score": 4.9804
+      "score": 5.0021
     },
     {
       "id": "https://openalex.org/W4416934565",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 42.013237,
+      "relevance_score": 45.245728,
       "keyword_score": 9.0,
-      "score": 4.9155
+      "score": 4.935
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 32.99706,
+      "relevance_score": 35.23959,
       "keyword_score": 8.7,
-      "score": 4.9131
+      "score": 4.9303
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 32.99878,
+      "relevance_score": 34.247227,
       "keyword_score": 8.5,
-      "score": 4.8483
+      "score": 4.8577
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -143,9 +143,9 @@
         "dryland_birds_heatwaves",
         "land_use_climate_interactions"
       ],
-      "relevance_score": 48.99175,
+      "relevance_score": 52.43335,
       "keyword_score": 7.6,
-      "score": 4.6874
+      "score": 4.7053
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -161,9 +161,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.691324,
+      "relevance_score": 28.505705,
       "keyword_score": 8.1,
-      "score": 4.6175
+      "score": 4.6245
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -179,27 +179,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.273958,
+      "relevance_score": 31.047533,
       "keyword_score": 7.6,
-      "score": 4.5869
-    },
-    {
-      "id": "https://openalex.org/W7155160913",
-      "title": "Beyond where species go: integrating SDMs, functional traits, and the Tree of Life to anticipate climate‑driven change in ecosystem functioning",
-      "publication_date": "2026-04-22",
-      "journal": "EcoEvoRxiv",
-      "authors_text": "Bruno Eleres Soares, Romullo Lima, Jessica Reemeyer, Thaïs A. Bernos, Christophe Brabant et al.",
-      "abstract": "Forecasting biodiversity under climate-change scenarios typically involves applying species distribution models (SDMs) to project shifts in the areas where abiotic conditions are suitable for a given species under future climates, often interpreted as gains or losses in species ranges. Although the impacts of species loss are often quantified using measur...",
-      "primary_url": "https://doi.org/10.32942/x21d4k",
-      "doi_url": "https://doi.org/10.32942/x21d4k",
-      "openalex_url": "https://openalex.org/W7155160913",
-      "type": "preprint",
-      "matched_topic_keys": [
-        "global_change_biodiversity"
-      ],
-      "relevance_score": 51.784306,
-      "keyword_score": 7.6,
-      "score": 4.4922
+      "score": 4.602
     },
     {
       "id": "https://openalex.org/W4416896234",
@@ -215,9 +197,28 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 25.714901,
+      "relevance_score": 27.129063,
       "keyword_score": 8.3,
-      "score": 4.4874
+      "score": 4.5011
+    },
+    {
+      "id": "https://openalex.org/W7203883691",
+      "title": "Modeling the effects of climate risk on primates globally: New perspectives on conservation priorities",
+      "publication_date": "2026-08-21",
+      "journal": "Science Advances",
+      "authors_text": "Yang Teng, Yueqi Yin, Ying Shen, Yue Sun, Jiawen Liu et al.",
+      "abstract": "Rapid climate change poses a severe threat to biodiversity, and phylogenetic diversity-a key metric capturing evolutionary uniqueness and adaptive potential-is critical for conservation. Integrating a well-resolved phylogenetic tree of 424 primate species, we combined spatial analysis and climate risk modeling to explore global spatiotemporal patterns of...",
+      "primary_url": "https://doi.org/10.1126/sciadv.aeg0031",
+      "doi_url": "https://doi.org/10.1126/sciadv.aeg0031",
+      "openalex_url": "https://openalex.org/W7203883691",
+      "type": "article",
+      "matched_topic_keys": [
+        "ecological_modelling_biogeography",
+        "extinction_risk_conservation"
+      ],
+      "relevance_score": 38.34308,
+      "keyword_score": 7.3,
+      "score": 4.456
     }
   ]
 }
