@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:46:54.939229+00:00",
+  "generated_at": "2026-12-03T03:56:43.569161+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 55.838776,
+      "relevance_score": 55.08022,
       "keyword_score": 12.5,
-      "score": 6.7014
+      "score": 6.6961
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 26.841679,
+      "relevance_score": 29.717182,
       "keyword_score": 9.7,
-      "score": 5.8139
+      "score": 5.8399
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,27 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 58.954258,
+      "relevance_score": 58.212738,
       "keyword_score": 10.2,
-      "score": 5.6145
+      "score": 5.6095
+    },
+    {
+      "id": "https://openalex.org/W7123615012",
+      "title": "Protected areas, habitat integrity and terrestrial mammal biodiversity in Lebanon",
+      "publication_date": "2026-01-14",
+      "journal": "Environmental Conservation",
+      "authors_text": "Giacomo Cremonesi, Stefano Rota Martir, Alessandra Gagliardi, Shadi El Indary, Maher Mckenna et al.",
+      "abstract": "Summary Political instability, socio-economic challenges and ongoing conflict hinder effective conservation and monitoring efforts within Lebanon’s nature reserves (NRs) and thus threaten the country’s biodiversity. The first nationwide NR mammal survey in 2023–2024 employed camera traps and line transect sampling to assess species presence and evaluate t...",
+      "primary_url": "https://doi.org/10.1017/s0376892925100283",
+      "doi_url": "https://doi.org/10.1017/s0376892925100283",
+      "openalex_url": "https://openalex.org/W7123615012",
+      "type": "article",
+      "matched_topic_keys": [
+        "species_distribution_monitoring"
+      ],
+      "relevance_score": 31.15929,
+      "keyword_score": 9.4,
+      "score": 5.032
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,9 +88,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 45.05048,
+      "relevance_score": 44.485935,
       "keyword_score": 8.6,
-      "score": 5.0021
+      "score": 4.9971
     },
     {
       "id": "https://openalex.org/W4416934565",
@@ -88,9 +106,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 45.245728,
+      "relevance_score": 44.80866,
       "keyword_score": 9.0,
-      "score": 4.935
+      "score": 4.9309
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +124,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 35.23959,
+      "relevance_score": 34.89118,
       "keyword_score": 8.7,
-      "score": 4.9303
+      "score": 4.926
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +142,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 34.247227,
+      "relevance_score": 34.028194,
       "keyword_score": 8.5,
-      "score": 4.8577
+      "score": 4.8544
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -143,9 +161,9 @@
         "dryland_birds_heatwaves",
         "land_use_climate_interactions"
       ],
-      "relevance_score": 52.43335,
+      "relevance_score": 51.9896,
       "keyword_score": 7.6,
-      "score": 4.7053
+      "score": 4.7014
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -157,13 +175,13 @@
       "primary_url": "https://doi.org/10.21425/fob.19.204479",
       "doi_url": "https://doi.org/10.21425/fob.19.204479",
       "openalex_url": "https://openalex.org/W7202247860",
-      "type": "article",
+      "type": "review",
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.505705,
+      "relevance_score": 28.385311,
       "keyword_score": 8.1,
-      "score": 4.6245
+      "score": 4.6219
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -179,27 +197,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 31.047533,
+      "relevance_score": 30.874603,
       "keyword_score": 7.6,
-      "score": 4.602
-    },
-    {
-      "id": "https://openalex.org/W4416896234",
-      "title": "Data fusion and integrated species distribution models for three endangered ferns (Culcita macrocarpa, Diplazium caudatum, and Pteris incompleta) in a Mediterranean biodiversity hotspot",
-      "publication_date": "2025-12-02",
-      "journal": "Frontiers in Plant Science",
-      "authors_text": "Ángel Ruiz‐Valero, Jaime Francisco Pereña-Ortiz, Ángel Enrique Salvo Tierra",
-      "abstract": "Introduction: Accurately modeling the distribution and abundance of rare and threatened species is considered critical for informing conservation strategies under increasing environmental pressures. Three threatened paleomediterranean relict ferns, Culcita macrocarpa, Diplazium caudatum, and Pteris incompleta, are restricted to climatically stable microha...",
-      "primary_url": "https://doi.org/10.3389/fpls.2025.1650159",
-      "doi_url": "https://doi.org/10.3389/fpls.2025.1650159",
-      "openalex_url": "https://openalex.org/W4416896234",
-      "type": "article",
-      "matched_topic_keys": [
-        "ecological_modelling_biogeography"
-      ],
-      "relevance_score": 27.129063,
-      "keyword_score": 8.3,
-      "score": 4.5011
+      "score": 4.599
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -216,9 +216,9 @@
         "ecological_modelling_biogeography",
         "extinction_risk_conservation"
       ],
-      "relevance_score": 38.34308,
+      "relevance_score": 37.855164,
       "keyword_score": 7.3,
-      "score": 4.456
+      "score": 4.451
     }
   ]
 }
