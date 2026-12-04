@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:56:43.569161+00:00",
+  "generated_at": "2026-12-04T05:18:55.511094+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 55.08022,
+      "relevance_score": 54.621635,
       "keyword_score": 12.5,
-      "score": 6.6961
+      "score": 6.693
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.717182,
+      "relevance_score": 29.56018,
       "keyword_score": 9.7,
-      "score": 5.8399
+      "score": 5.8377
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 58.212738,
+      "relevance_score": 57.775406,
       "keyword_score": 10.2,
-      "score": 5.6095
+      "score": 5.6067
     },
     {
       "id": "https://openalex.org/W7123615012",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "species_distribution_monitoring"
       ],
-      "relevance_score": 31.15929,
+      "relevance_score": 31.027672,
       "keyword_score": 9.4,
-      "score": 5.032
+      "score": 5.0301
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -88,27 +88,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 44.485935,
+      "relevance_score": 44.093304,
       "keyword_score": 8.6,
-      "score": 4.9971
-    },
-    {
-      "id": "https://openalex.org/W4416934565",
-      "title": "Climate change will greatly alter multifaceted biodiversity patterns in goatfish species",
-      "publication_date": "2025-12-03",
-      "journal": "npj Biodiversity",
-      "authors_text": "Hongwei Huang, Geng Qin, Zhixin Zhang, Qiang Lin",
-      "abstract": "Multifaceted biodiversity is crucial for biological conservation and ecosystem sustainability but has been largely neglected in marine biodiversity research. Here we focused on 53 goatfish species of the family Mullidae, developed species distribution models using 34,577 georeferenced occurrence records, and examined redistribution of multifaceted biodive...",
-      "primary_url": "https://doi.org/10.1038/s44185-025-00113-6",
-      "doi_url": "https://doi.org/10.1038/s44185-025-00113-6",
-      "openalex_url": "https://openalex.org/W4416934565",
-      "type": "article",
-      "matched_topic_keys": [
-        "land_use_climate_interactions"
-      ],
-      "relevance_score": 44.80866,
-      "keyword_score": 9.0,
-      "score": 4.9309
+      "score": 4.994
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -124,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 34.89118,
+      "relevance_score": 34.657917,
       "keyword_score": 8.7,
-      "score": 4.926
+      "score": 4.9234
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -142,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 34.028194,
+      "relevance_score": 33.81816,
       "keyword_score": 8.5,
-      "score": 4.8544
+      "score": 4.8519
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -161,9 +143,9 @@
         "dryland_birds_heatwaves",
         "land_use_climate_interactions"
       ],
-      "relevance_score": 51.9896,
+      "relevance_score": 51.623695,
       "keyword_score": 7.6,
-      "score": 4.7014
+      "score": 4.6987
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -179,9 +161,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.385311,
+      "relevance_score": 28.247824,
       "keyword_score": 8.1,
-      "score": 4.6219
+      "score": 4.6198
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -197,9 +179,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 30.874603,
+      "relevance_score": 30.754477,
       "keyword_score": 7.6,
-      "score": 4.599
+      "score": 4.5972
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -216,9 +198,27 @@
         "ecological_modelling_biogeography",
         "extinction_risk_conservation"
       ],
-      "relevance_score": 37.855164,
+      "relevance_score": 37.542873,
       "keyword_score": 7.3,
-      "score": 4.451
+      "score": 4.4479
+    },
+    {
+      "id": "https://openalex.org/W7159869865",
+      "title": "PondNet – towards a global network of experiments on the effects of climate change on aquatic ecosystems",
+      "publication_date": "2026-04-29",
+      "journal": "Ecography",
+      "authors_text": "Miguel Graça Matias, Dominique Gravel, Jonathan M. Chase, Carla Pinto‐Cruz, David García‐Callejas et al.",
+      "abstract": "Global change is reshaping the distribution of biodiversity and the functioning of ecosystems. Predicting the long‐term consequences of such changes remains a challenge due to a need for a clear understanding of the mechanisms underpinning ecosystem‐level responses, as well as the role of geographical and environmental contingencies. We propose that these...",
+      "primary_url": "https://doi.org/10.1002/ecog.07450",
+      "doi_url": "https://doi.org/10.1002/ecog.07450",
+      "openalex_url": "https://openalex.org/W7159869865",
+      "type": "article",
+      "matched_topic_keys": [
+        "global_change_biodiversity"
+      ],
+      "relevance_score": 64.12252,
+      "keyword_score": 6.5,
+      "score": 4.4414
     }
   ]
 }
