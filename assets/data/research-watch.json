@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:18:55.511094+00:00",
+  "generated_at": "2026-12-05T13:28:12.795144+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 54.621635,
+      "relevance_score": 53.167233,
       "keyword_score": 12.5,
-      "score": 6.693
+      "score": 6.6848
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.56018,
+      "relevance_score": 29.160366,
       "keyword_score": 9.7,
-      "score": 5.8377
+      "score": 5.8332
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 57.775406,
+      "relevance_score": 56.156845,
       "keyword_score": 10.2,
-      "score": 5.6067
+      "score": 5.5981
     },
     {
       "id": "https://openalex.org/W7123615012",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "species_distribution_monitoring"
       ],
-      "relevance_score": 31.027672,
+      "relevance_score": 30.541132,
       "keyword_score": 9.4,
-      "score": 5.0301
+      "score": 5.025
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 44.093304,
+      "relevance_score": 42.909462,
       "keyword_score": 8.6,
-      "score": 4.994
+      "score": 4.9857
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 34.657917,
+      "relevance_score": 33.83767,
       "keyword_score": 8.7,
-      "score": 4.9234
+      "score": 4.9161
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,28 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.81816,
+      "relevance_score": 33.30471,
       "keyword_score": 8.5,
-      "score": 4.8519
-    },
-    {
-      "id": "https://openalex.org/W7210280516",
-      "title": "Land use and climate warming interact to reshape global avian biodiversity through ecological filtering and homogenisation",
-      "publication_date": "2026-10-09",
-      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "authors_text": "Chenchen Ding, Tim Newbold, Adrienne Etard, Richard Cornford, Martin Jung et al.",
-      "abstract": "Land-use and climate change are dominant drivers of terrestrial biodiversity change, yet are usually analysed separately although they co-occur and may interact. We integrated global bird assemblage records from PREDICTS with temperature anomalies and species’ ecological characteristics to test how land use modifies biodiversity responses to climate warmi...",
-      "primary_url": "https://doi.org/10.64898/2026.10.08.757631",
-      "doi_url": "https://doi.org/10.64898/2026.10.08.757631",
-      "openalex_url": "https://openalex.org/W7210280516",
-      "type": "preprint",
-      "matched_topic_keys": [
-        "dryland_birds_heatwaves",
-        "land_use_climate_interactions"
-      ],
-      "relevance_score": 51.623695,
-      "keyword_score": 7.6,
-      "score": 4.6987
+      "score": 4.847
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -161,9 +142,27 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.247824,
+      "relevance_score": 27.983547,
       "keyword_score": 8.1,
-      "score": 4.6198
+      "score": 4.6165
+    },
+    {
+      "id": "https://openalex.org/W7210280516",
+      "title": "Land use and climate warming interact to reshape global avian biodiversity through ecological filtering and homogenisation",
+      "publication_date": "2026-10-09",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors_text": "Chenchen Ding, Tim Newbold, Adrienne Etard, Richard Cornford, Martin Jung et al.",
+      "abstract": "Land-use and climate change are dominant drivers of terrestrial biodiversity change, yet are usually analysed separately although they co-occur and may interact. We integrated global bird assemblage records from PREDICTS with temperature anomalies and species’ ecological characteristics to test how land use modifies biodiversity responses to climate warmi...",
+      "primary_url": "https://doi.org/10.64898/2026.10.08.757631",
+      "doi_url": "https://doi.org/10.64898/2026.10.08.757631",
+      "openalex_url": "https://openalex.org/W7210280516",
+      "type": "preprint",
+      "matched_topic_keys": [
+        "land_use_climate_interactions"
+      ],
+      "relevance_score": 50.571224,
+      "keyword_score": 7.6,
+      "score": 4.6123
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -179,9 +178,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 30.754477,
+      "relevance_score": 30.291927,
       "keyword_score": 7.6,
-      "score": 4.5972
+      "score": 4.5923
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -198,9 +197,9 @@
         "ecological_modelling_biogeography",
         "extinction_risk_conservation"
       ],
-      "relevance_score": 37.542873,
+      "relevance_score": 36.521034,
       "keyword_score": 7.3,
-      "score": 4.4479
+      "score": 4.4397
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -216,9 +215,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 64.12252,
+      "relevance_score": 62.393883,
       "keyword_score": 6.5,
-      "score": 4.4414
+      "score": 4.4331
     }
   ]
 }
