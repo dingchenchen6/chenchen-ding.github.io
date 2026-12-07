@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:39:30.944298+00:00",
+  "generated_at": "2026-12-07T15:39:20.779573+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 53.111214,
+      "relevance_score": 53.25025,
       "keyword_score": 12.5,
-      "score": 6.6838
+      "score": 6.6837
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.7999,
+      "relevance_score": 29.703747,
       "keyword_score": 9.7,
-      "score": 5.8383
+      "score": 5.8367
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 58.584915,
+      "relevance_score": 57.974205,
       "keyword_score": 10.2,
-      "score": 5.609
+      "score": 5.6053
     },
     {
       "id": "https://openalex.org/W7123615012",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "species_distribution_monitoring"
       ],
-      "relevance_score": 31.301449,
+      "relevance_score": 31.078926,
       "keyword_score": 9.4,
-      "score": 5.0309
+      "score": 5.0282
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 44.798122,
+      "relevance_score": 44.241047,
       "keyword_score": 8.6,
-      "score": 4.9968
+      "score": 4.9926
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 35.000103,
+      "relevance_score": 34.038265,
       "keyword_score": 8.7,
-      "score": 4.9246
+      "score": 4.9162
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.33902,
+      "relevance_score": 34.011932,
       "keyword_score": 8.5,
-      "score": 4.8465
+      "score": 4.8512
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -140,12 +140,11 @@
       "openalex_url": "https://openalex.org/W7210280516",
       "type": "preprint",
       "matched_topic_keys": [
-        "dryland_birds_heatwaves",
         "land_use_climate_interactions"
       ],
-      "relevance_score": 52.250763,
+      "relevance_score": 51.6337,
       "keyword_score": 7.6,
-      "score": 4.7005
+      "score": 4.6165
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -161,9 +160,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.964966,
+      "relevance_score": 27.977962,
       "keyword_score": 8.1,
-      "score": 4.6155
+      "score": 4.6149
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -179,28 +178,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 30.263584,
+      "relevance_score": 30.706364,
       "keyword_score": 7.6,
-      "score": 4.5913
-    },
-    {
-      "id": "https://openalex.org/W7203883691",
-      "title": "Modeling the effects of climate risk on primates globally: New perspectives on conservation priorities",
-      "publication_date": "2026-08-21",
-      "journal": "Science Advances",
-      "authors_text": "Yang Teng, Yueqi Yin, Ying Shen, Yue Sun, Jiawen Liu et al.",
-      "abstract": "Rapid climate change poses a severe threat to biodiversity, and phylogenetic diversity-a key metric capturing evolutionary uniqueness and adaptive potential-is critical for conservation. Integrating a well-resolved phylogenetic tree of 424 primate species, we combined spatial analysis and climate risk modeling to explore global spatiotemporal patterns of...",
-      "primary_url": "https://doi.org/10.1126/sciadv.aeg0031",
-      "doi_url": "https://doi.org/10.1126/sciadv.aeg0031",
-      "openalex_url": "https://openalex.org/W7203883691",
-      "type": "article",
-      "matched_topic_keys": [
-        "ecological_modelling_biogeography",
-        "extinction_risk_conservation"
-      ],
-      "relevance_score": 37.956764,
-      "keyword_score": 7.3,
-      "score": 4.4494
+      "score": 4.5944
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -216,9 +196,27 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 62.41625,
+      "relevance_score": 63.85583,
       "keyword_score": 6.5,
-      "score": 4.4324
+      "score": 4.4379
+    },
+    {
+      "id": "https://openalex.org/W7203883691",
+      "title": "Modeling the effects of climate risk on primates globally: New perspectives on conservation priorities",
+      "publication_date": "2026-08-21",
+      "journal": "Science Advances",
+      "authors_text": "Yang Teng, Yueqi Yin, Ying Shen, Yue Sun, Jiawen Liu et al.",
+      "abstract": "Rapid climate change poses a severe threat to biodiversity, and phylogenetic diversity-a key metric capturing evolutionary uniqueness and adaptive potential-is critical for conservation. Integrating a well-resolved phylogenetic tree of 424 primate species, we combined spatial analysis and climate risk modeling to explore global spatiotemporal patterns of...",
+      "primary_url": "https://doi.org/10.1126/sciadv.aeg0031",
+      "doi_url": "https://doi.org/10.1126/sciadv.aeg0031",
+      "openalex_url": "https://openalex.org/W7203883691",
+      "type": "article",
+      "matched_topic_keys": [
+        "extinction_risk_conservation"
+      ],
+      "relevance_score": 36.986362,
+      "keyword_score": 7.3,
+      "score": 4.3616
     }
   ]
 }
