@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:39:20.779573+00:00",
+  "generated_at": "2026-12-08T15:38:59.729649+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 53.25025,
+      "relevance_score": 53.50851,
       "keyword_score": 12.5,
-      "score": 6.6837
+      "score": 6.6843
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.703747,
+      "relevance_score": 29.084082,
       "keyword_score": 9.7,
-      "score": 5.8367
+      "score": 5.8302
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,27 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 57.974205,
+      "relevance_score": 57.76199,
       "keyword_score": 10.2,
-      "score": 5.6053
-    },
-    {
-      "id": "https://openalex.org/W7123615012",
-      "title": "Protected areas, habitat integrity and terrestrial mammal biodiversity in Lebanon",
-      "publication_date": "2026-01-14",
-      "journal": "Environmental Conservation",
-      "authors_text": "Giacomo Cremonesi, Stefano Rota Martir, Alessandra Gagliardi, Shadi El Indary, Maher Mckenna et al.",
-      "abstract": "Summary Political instability, socio-economic challenges and ongoing conflict hinder effective conservation and monitoring efforts within Lebanon’s nature reserves (NRs) and thus threaten the country’s biodiversity. The first nationwide NR mammal survey in 2023–2024 employed camera traps and line transect sampling to assess species presence and evaluate t...",
-      "primary_url": "https://doi.org/10.1017/s0376892925100283",
-      "doi_url": "https://doi.org/10.1017/s0376892925100283",
-      "openalex_url": "https://openalex.org/W7123615012",
-      "type": "article",
-      "matched_topic_keys": [
-        "species_distribution_monitoring"
-      ],
-      "relevance_score": 31.078926,
-      "keyword_score": 9.4,
-      "score": 5.0282
+      "score": 5.6035
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -88,9 +70,27 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 44.241047,
+      "relevance_score": 43.588913,
       "keyword_score": 8.6,
-      "score": 4.9926
+      "score": 4.9877
+    },
+    {
+      "id": "https://openalex.org/W7161638460",
+      "title": "A Global, Taxon‐Stratified, High‐Resolution Sampling‐Effort Dataset From GBIF for Bias‐Aware Ecological Modelling",
+      "publication_date": "2026-05-01",
+      "journal": "Diversity and Distributions",
+      "authors_text": "Ahmed El‐Gabbas",
+      "abstract": "Introduction and Aim Spatiotemporal and taxonomic sampling bias in biodiversity occurrence data poses critical challenges for robust ecological inference, species distribution models (SDMs), and conservation planning. Despite the exponential growth in global biodiversity records over recent decades, these biases persist. This study converts raw occurrence...",
+      "primary_url": "https://doi.org/10.1111/ddi.70205",
+      "doi_url": "https://doi.org/10.1111/ddi.70205",
+      "openalex_url": "https://openalex.org/W7161638460",
+      "type": "article",
+      "matched_topic_keys": [
+        "ecological_modelling_biogeography"
+      ],
+      "relevance_score": 27.16432,
+      "keyword_score": 8.4,
+      "score": 4.9531
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 34.038265,
+      "relevance_score": 34.551426,
       "keyword_score": 8.7,
-      "score": 4.9162
+      "score": 4.9195
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 34.011932,
+      "relevance_score": 33.604042,
       "keyword_score": 8.5,
-      "score": 4.8512
+      "score": 4.8471
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -142,9 +142,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 51.6337,
+      "relevance_score": 51.426796,
       "keyword_score": 7.6,
-      "score": 4.6165
+      "score": 4.6146
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -160,9 +160,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.977962,
+      "relevance_score": 27.729193,
       "keyword_score": 8.1,
-      "score": 4.6149
+      "score": 4.6117
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -178,9 +178,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 30.706364,
+      "relevance_score": 30.416924,
       "keyword_score": 7.6,
-      "score": 4.5944
+      "score": 4.5911
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -196,9 +196,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 63.85583,
+      "relevance_score": 64.412605,
       "keyword_score": 6.5,
-      "score": 4.4379
+      "score": 4.4395
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -214,9 +214,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 36.986362,
+      "relevance_score": 36.98759,
       "keyword_score": 7.3,
-      "score": 4.3616
+      "score": 4.3608
     }
   ]
 }
