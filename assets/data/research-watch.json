@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:59:47.782836+00:00",
+  "generated_at": "2026-12-10T19:50:17.579349+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 54.102364,
+      "relevance_score": 53.364983,
       "keyword_score": 12.5,
-      "score": 6.6865
+      "score": 6.682
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 29.115492,
+      "relevance_score": 28.928581,
       "keyword_score": 9.7,
-      "score": 5.8297
+      "score": 5.8272
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 57.24279,
+      "relevance_score": 56.672264,
       "keyword_score": 10.2,
-      "score": 5.6003
+      "score": 5.5968
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 43.655,
+      "relevance_score": 43.08602,
       "keyword_score": 8.6,
-      "score": 4.9874
+      "score": 4.983
     },
     {
       "id": "https://openalex.org/W7161638460",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.61308,
+      "relevance_score": 27.488178,
       "keyword_score": 8.4,
-      "score": 4.9568
+      "score": 4.9548
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 34.27041,
+      "relevance_score": 33.884266,
       "keyword_score": 8.7,
-      "score": 4.9165
+      "score": 4.9127
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.397964,
+      "relevance_score": 33.148106,
       "keyword_score": 8.5,
-      "score": 4.8447
+      "score": 4.8419
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -142,9 +142,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 51.337303,
+      "relevance_score": 51.03582,
       "keyword_score": 7.6,
-      "score": 4.6134
+      "score": 4.611
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -160,9 +160,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.665382,
+      "relevance_score": 27.529638,
       "keyword_score": 8.1,
-      "score": 4.6103
+      "score": 4.6082
     },
     {
       "id": "https://openalex.org/W4417321585",
@@ -178,9 +178,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 30.218943,
+      "relevance_score": 30.013523,
       "keyword_score": 7.6,
-      "score": 4.5886
+      "score": 4.5859
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -196,9 +196,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 63.74844,
+      "relevance_score": 62.73816,
       "keyword_score": 6.5,
-      "score": 4.4359
+      "score": 4.4307
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -214,9 +214,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 37.11763,
+      "relevance_score": 36.814053,
       "keyword_score": 7.3,
-      "score": 4.361
+      "score": 4.358
     }
   ]
 }
