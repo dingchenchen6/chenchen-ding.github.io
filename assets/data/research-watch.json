@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:02:14.730595+00:00",
+  "generated_at": "2026-12-18T10:37:56.069732+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,16 +16,16 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 52.419952,
+      "relevance_score": 54.516792,
       "keyword_score": 12.5,
-      "score": 6.6717
+      "score": 6.6817
     },
     {
       "id": "https://openalex.org/W7241635315",
       "title": "Reef Fish Community Structure Is Shaped by Biogeography and Spatial Scale",
       "publication_date": "2026-11-29",
       "journal": "Global Ecology and Biogeography",
-      "authors_text": "Mariana G. Bender, Juan P. Quimbayo, Melina F. Maxwell, Sergio R. Floeter, Fabien Leprieur",
+      "authors_text": "Mariana G. Bender, Juan Pablo Quimbayo, Melina F. Maxwell, Sergio R. Floeter, Fabien Leprieur",
       "abstract": "Aim Investigating biodiversity dimensions across space can reveal the roles of evolutionary, historical, and ecological processes in community assembly, yet how these drivers vary across spatial scales remains largely unresolved. We combined abundance, traits, and phylogenetic data for 1855 reef fish species to assess the functional and phylogenetic struc...",
       "primary_url": "https://doi.org/10.1111/geb.70344",
       "doi_url": "https://doi.org/10.1111/geb.70344",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.955769,
+      "relevance_score": 29.513227,
       "keyword_score": 9.7,
-      "score": 5.8221
+      "score": 5.8265
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 54.986404,
+      "relevance_score": 57.462006,
       "keyword_score": 10.2,
-      "score": 5.5831
+      "score": 5.5944
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 42.14463,
+      "relevance_score": 43.936188,
       "keyword_score": 8.6,
-      "score": 4.9716
+      "score": 4.9822
     },
     {
       "id": "https://openalex.org/W7161638460",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 26.893631,
+      "relevance_score": 28.095493,
       "keyword_score": 8.4,
-      "score": 4.9435
+      "score": 4.9546
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 33.231827,
+      "relevance_score": 34.62885,
       "keyword_score": 8.7,
-      "score": 4.902
+      "score": 4.9125
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.084824,
+      "relevance_score": 33.87603,
       "keyword_score": 8.5,
-      "score": 4.836
+      "score": 4.8417
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -142,9 +142,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.748093,
+      "relevance_score": 28.293564,
       "keyword_score": 8.1,
-      "score": 4.605
+      "score": 4.6095
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -160,9 +160,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 49.24613,
+      "relevance_score": 51.455933,
       "keyword_score": 7.6,
-      "score": 4.5958
+      "score": 4.6071
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -178,27 +178,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 61.04894,
+      "relevance_score": 64.23974,
       "keyword_score": 6.5,
-      "score": 4.4178
-    },
-    {
-      "id": "https://openalex.org/W7213936009",
-      "title": "Macrobenthic metacommunity stability increases with species asynchrony not species richness",
-      "publication_date": "2026-09-21",
-      "journal": "Communications Biology",
-      "authors_text": "Orlando Lam‐Gordillo, Takehiro Sasaki, Emily J. Douglas, Katie M. Cook, Yuki Iwachido et al.",
-      "abstract": "Climate change and other anthropogenic pressures are impacting biodiversity and altering the structure, function, and stability of ecosystems worldwide. Understanding the drivers of coastal ecosystem stability amid environmental change remains a global challenge. Here, we investigated temporal (30 years) and spatial (region, estuary, and site) stability d...",
-      "primary_url": "https://doi.org/10.1038/s42003-026-11028-8",
-      "doi_url": "https://doi.org/10.1038/s42003-026-11028-8",
-      "openalex_url": "https://openalex.org/W7213936009",
-      "type": "article",
-      "matched_topic_keys": [
-        "land_use_climate_interactions"
-      ],
-      "relevance_score": 44.814384,
-      "keyword_score": 7.1,
-      "score": 4.3461
+      "score": 4.4311
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -214,9 +196,27 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 35.697456,
+      "relevance_score": 37.556774,
       "keyword_score": 7.3,
-      "score": 4.3442
+      "score": 4.3573
+    },
+    {
+      "id": "https://openalex.org/W7213936009",
+      "title": "Macrobenthic metacommunity stability increases with species asynchrony not species richness",
+      "publication_date": "2026-09-21",
+      "journal": "Communications Biology",
+      "authors_text": "Orlando Lam‐Gordillo, Takehiro Sasaki, Emily J. Douglas, Katie M. Cook, Yuki Iwachido et al.",
+      "abstract": "Climate change and other anthropogenic pressures are impacting biodiversity and altering the structure, function, and stability of ecosystems worldwide. Understanding the drivers of coastal ecosystem stability amid environmental change remains a global challenge. Here, we investigated temporal (30 years) and spatial (region, estuary, and site) stability d...",
+      "primary_url": "https://doi.org/10.1038/s42003-026-11028-8",
+      "doi_url": "https://doi.org/10.1038/s42003-026-11028-8",
+      "openalex_url": "https://openalex.org/W7213936009",
+      "type": "article",
+      "matched_topic_keys": [
+        "land_use_climate_interactions"
+      ],
+      "relevance_score": 45.863663,
+      "keyword_score": 7.1,
+      "score": 4.3517
     }
   ]
 }
