@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:44:48.369274+00:00",
+  "generated_at": "2026-12-23T11:37:14.890907+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,16 +16,16 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 52.522957,
+      "relevance_score": 52.250553,
       "keyword_score": 12.5,
-      "score": 6.6684
+      "score": 6.6662
     },
     {
       "id": "https://openalex.org/W7241635315",
       "title": "Reef Fish Community Structure Is Shaped by Biogeography and Spatial Scale",
       "publication_date": "2026-11-29",
       "journal": "Global Ecology and Biogeography",
-      "authors_text": "Mariana G. Bender, Juan Pablo Quimbayo, Melina F. Maxwell, Sergio R. Floeter, Fabien Leprieur",
+      "authors_text": "Mariana Gomes Bender, Juan Pablo Quimbayo, Melina F. Maxwell, Sergio Ricardo Floeter, Fabien Leprieur",
       "abstract": "Aim Investigating biodiversity dimensions across space can reveal the roles of evolutionary, historical, and ecological processes in community assembly, yet how these drivers vary across spatial scales remains largely unresolved. We combined abundance, traits, and phylogenetic data for 1855 reef fish species to assess the functional and phylogenetic struc...",
       "primary_url": "https://doi.org/10.1111/geb.70344",
       "doi_url": "https://doi.org/10.1111/geb.70344",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.871677,
+      "relevance_score": 28.719131,
       "keyword_score": 9.7,
-      "score": 5.8175
+      "score": 5.8153
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 55.339554,
+      "relevance_score": 55.032883,
       "keyword_score": 10.2,
-      "score": 5.581
+      "score": 5.5787
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,9 +70,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 42.43991,
+      "relevance_score": 42.16901,
       "keyword_score": 8.6,
-      "score": 4.9697
+      "score": 4.9672
     },
     {
       "id": "https://openalex.org/W7161638460",
@@ -88,9 +88,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.19198,
+      "relevance_score": 26.991634,
       "keyword_score": 8.4,
-      "score": 4.9427
+      "score": 4.9399
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 33.537987,
+      "relevance_score": 33.36166,
       "keyword_score": 8.7,
-      "score": 4.9007
+      "score": 4.8985
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.056587,
+      "relevance_score": 32.774902,
       "keyword_score": 8.5,
-      "score": 4.8319
+      "score": 4.8288
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -142,9 +142,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.802439,
+      "relevance_score": 27.606594,
       "keyword_score": 8.1,
-      "score": 4.6017
+      "score": 4.599
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -160,9 +160,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 49.926067,
+      "relevance_score": 49.65242,
       "keyword_score": 7.6,
-      "score": 4.5957
+      "score": 4.5935
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -178,9 +178,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 61.552277,
+      "relevance_score": 61.15298,
       "keyword_score": 6.5,
-      "score": 4.4163
+      "score": 4.4137
     },
     {
       "id": "https://openalex.org/W7213936009",
@@ -196,9 +196,9 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 44.953217,
+      "relevance_score": 44.884453,
       "keyword_score": 7.1,
-      "score": 4.3432
+      "score": 4.342
     },
     {
       "id": "https://openalex.org/W7203883691",
@@ -214,9 +214,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 36.04268,
+      "relevance_score": 35.92208,
       "keyword_score": 7.3,
-      "score": 4.343
+      "score": 4.3413
     }
   ]
 }
