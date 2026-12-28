@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:14:35.466158+00:00",
+  "generated_at": "2026-12-28T13:20:22.443495+00:00",
   "source": "OpenAlex",
   "items": [
     {
@@ -16,9 +16,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 52.16371,
+      "relevance_score": 50.56158,
       "keyword_score": 12.5,
-      "score": 6.6627
+      "score": 6.6534
     },
     {
       "id": "https://openalex.org/W7241635315",
@@ -34,9 +34,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 28.797428,
+      "relevance_score": 27.661604,
       "keyword_score": 9.7,
-      "score": 5.813
+      "score": 5.8013
     },
     {
       "id": "https://openalex.org/W7154621734",
@@ -52,9 +52,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 54.554176,
+      "relevance_score": 52.473267,
       "keyword_score": 10.2,
-      "score": 5.5732
+      "score": 5.5618
     },
     {
       "id": "https://openalex.org/W7220861042",
@@ -70,27 +70,27 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 41.866196,
+      "relevance_score": 40.99095,
       "keyword_score": 8.6,
-      "score": 4.9621
+      "score": 4.9556
     },
     {
-      "id": "https://openalex.org/W7161638460",
-      "title": "A Global, Taxon‐Stratified, High‐Resolution Sampling‐Effort Dataset From GBIF for Bias‐Aware Ecological Modelling",
-      "publication_date": "2026-05-19",
-      "journal": "Diversity and Distributions",
-      "authors_text": "Ahmed El‐Gabbas",
-      "abstract": "Introduction and Aim Spatiotemporal and taxonomic sampling bias in biodiversity occurrence data poses critical challenges for robust ecological inference, species distribution models (SDMs), and conservation planning. Despite the exponential growth in global biodiversity records over recent decades, these biases persist. This study converts raw occurrence...",
-      "primary_url": "https://doi.org/10.1111/ddi.70205",
-      "doi_url": "https://doi.org/10.1111/ddi.70205",
-      "openalex_url": "https://openalex.org/W7161638460",
-      "type": "article",
+      "id": "https://openalex.org/W7252945431",
+      "title": "Borrowing strength from relatives improves niche and distribution estimates for data-poor species",
+      "publication_date": "2026-12-18",
+      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors_text": "Shubhi Sharma, Jeremy M. Cohen, Walter Jetz",
+      "abstract": "Knowing where species occur underpins biogeography, tracking biodiversity change, and conservation planning. Yet many species have too few occurrence records for standard species distribution models (SDMs) to estimate their distributions reliably. These data-deficient species are routinely excluded, biasing macroecological inference and conservation prior...",
+      "primary_url": "https://doi.org/10.64898/2026.12.11.773376",
+      "doi_url": "https://doi.org/10.64898/2026.12.11.773376",
+      "openalex_url": "https://openalex.org/W7252945431",
+      "type": "preprint",
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 26.932632,
-      "keyword_score": 8.4,
-      "score": 4.95
+      "relevance_score": 27.368395,
+      "keyword_score": 8.6,
+      "score": 4.901
     },
     {
       "id": "https://openalex.org/W4412949132",
@@ -106,9 +106,9 @@
       "matched_topic_keys": [
         "extinction_risk_conservation"
       ],
-      "relevance_score": 33.195587,
+      "relevance_score": 31.78846,
       "keyword_score": 8.7,
-      "score": 4.8941
+      "score": 4.8815
     },
     {
       "id": "https://openalex.org/W7213328210",
@@ -124,9 +124,27 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 33.04939,
+      "relevance_score": 31.847618,
       "keyword_score": 8.5,
-      "score": 4.838
+      "score": 4.8272
+    },
+    {
+      "id": "https://openalex.org/W7142659748",
+      "title": "物种分布模型在宏观生态学和生物地理学中应用的思考",
+      "publication_date": "2026-01-01",
+      "journal": "Biodiversity Science",
+      "authors_text": "Qiao Huijie",
+      "abstract": "Background & Aims: Species distribution models (SDMs), often synonymous with ecological niche models (ENMs), have solidified their position as indispensable tools in modern macroecology, biogeography, species invasion and conservation. Their utility in predicting a species’ potential geographic range, evaluating the impacts of climate change, and guiding...",
+      "primary_url": "https://doi.org/10.17520/biods.2025238",
+      "doi_url": "https://doi.org/10.17520/biods.2025238",
+      "openalex_url": "https://openalex.org/W7142659748",
+      "type": "article",
+      "matched_topic_keys": [
+        "ecological_modelling_biogeography"
+      ],
+      "relevance_score": 35.685875,
+      "keyword_score": 8.6,
+      "score": 4.7037
     },
     {
       "id": "https://openalex.org/W7202247860",
@@ -142,9 +160,9 @@
       "matched_topic_keys": [
         "ecological_modelling_biogeography"
       ],
-      "relevance_score": 27.755589,
+      "relevance_score": 26.917028,
       "keyword_score": 8.1,
-      "score": 4.5974
+      "score": 4.5883
     },
     {
       "id": "https://openalex.org/W7210280516",
@@ -160,9 +178,27 @@
       "matched_topic_keys": [
         "land_use_climate_interactions"
       ],
-      "relevance_score": 49.508762,
+      "relevance_score": 47.21732,
       "keyword_score": 7.6,
-      "score": 4.5896
+      "score": 4.5758
+    },
+    {
+      "id": "https://openalex.org/W7155160913",
+      "title": "Beyond where species go: integrating SDMs, functional traits, and the Tree of Life to anticipate climate‑driven change in ecosystem functioning",
+      "publication_date": "2026-04-22",
+      "journal": "EcoEvoRxiv",
+      "authors_text": "Bruno Eleres Soares, Romullo Lima, Jessica Reemeyer, Thaïs A. Bernos, Christophe Brabant et al.",
+      "abstract": "Forecasting biodiversity under climate-change scenarios typically involves applying species distribution models (SDMs) to project shifts in the areas where abiotic conditions are suitable for a given species under future climates, often interpreted as gains or losses in species ranges. Although the impacts of species loss are often quantified using measur...",
+      "primary_url": "https://doi.org/10.32942/x21d4k",
+      "doi_url": "https://doi.org/10.32942/x21d4k",
+      "openalex_url": "https://openalex.org/W7155160913",
+      "type": "preprint",
+      "matched_topic_keys": [
+        "global_change_biodiversity"
+      ],
+      "relevance_score": 63.313324,
+      "keyword_score": 7.6,
+      "score": 4.5261
     },
     {
       "id": "https://openalex.org/W7159869865",
@@ -178,45 +214,9 @@
       "matched_topic_keys": [
         "global_change_biodiversity"
       ],
-      "relevance_score": 60.946278,
+      "relevance_score": 72.98048,
       "keyword_score": 6.5,
-      "score": 4.4097
-    },
-    {
-      "id": "https://openalex.org/W7213936009",
-      "title": "Macrobenthic metacommunity stability increases with species asynchrony not species richness",
-      "publication_date": "2026-09-21",
-      "journal": "Communications Biology",
-      "authors_text": "Orlando Lam‐Gordillo, Takehiro Sasaki, Emily J. Douglas, Katie M. Cook, Yuki Iwachido et al.",
-      "abstract": "Climate change and other anthropogenic pressures are impacting biodiversity and altering the structure, function, and stability of ecosystems worldwide. Understanding the drivers of coastal ecosystem stability amid environmental change remains a global challenge. Here, we investigated temporal (30 years) and spatial (region, estuary, and site) stability d...",
-      "primary_url": "https://doi.org/10.1038/s42003-026-11028-8",
-      "doi_url": "https://doi.org/10.1038/s42003-026-11028-8",
-      "openalex_url": "https://openalex.org/W7213936009",
-      "type": "article",
-      "matched_topic_keys": [
-        "land_use_climate_interactions"
-      ],
-      "relevance_score": 44.957645,
-      "keyword_score": 7.1,
-      "score": 4.3394
-    },
-    {
-      "id": "https://openalex.org/W7203883691",
-      "title": "Modeling the effects of climate risk on primates globally: New perspectives on conservation priorities",
-      "publication_date": "2026-08-21",
-      "journal": "Science Advances",
-      "authors_text": "Yang Teng, Yueqi Yin, Ying Shen, Yue Sun, Jiawen Liu et al.",
-      "abstract": "Rapid climate change poses a severe threat to biodiversity, and phylogenetic diversity-a key metric capturing evolutionary uniqueness and adaptive potential-is critical for conservation. Integrating a well-resolved phylogenetic tree of 424 primate species, we combined spatial analysis and climate risk modeling to explore global spatiotemporal patterns of...",
-      "primary_url": "https://doi.org/10.1126/sciadv.aeg0031",
-      "doi_url": "https://doi.org/10.1126/sciadv.aeg0031",
-      "openalex_url": "https://openalex.org/W7203883691",
-      "type": "article",
-      "matched_topic_keys": [
-        "extinction_risk_conservation"
-      ],
-      "relevance_score": 35.639736,
-      "keyword_score": 7.3,
-      "score": 4.3361
+      "score": 4.4587
     }
   ]
 }
